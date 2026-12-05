@@ -1,0 +1,7 @@
+# KiCad backups/caches
+*-backups/
+*.kicad_prl.lck
+fp-info-cache
+# OS
+.DS_Store
+Thumbs.db
