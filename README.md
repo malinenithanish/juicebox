@@ -27,7 +27,11 @@ At Maker Faire, someone would walk up, press the button, and type a question int
 **Onshape CAD:** <!-- TODO: paste the Onshape link (link sharing set to view only). The assembly includes the electronics as placeholder blocks. -->
 
 ### Full 3D assembly
-<!-- ![Assembly](images/assembly.png) -->
+![Assembly](images/assembly.png)
+
+| Front | Top | Side |
+| --- | --- | --- |
+| ![Front](images/view-front.png) | ![Top](images/view-top.png) | ![Side](images/view-side.png) |
 
 ### Exploded view
 <!-- ![Exploded view](images/exploded.png) -->
