@@ -61,24 +61,8 @@ Juicebox has no custom PCB. Every board is off-the-shelf. An ATX 24-pin breakout
 
 ### Schematic / wiring diagram
 
-<!-- TODO: check every line below against the real wiring. -->
-
-```mermaid
-flowchart LR
-    wall[Wall outlet] --> psu[ATX PSU]
-    psu -- 24-pin --> pb[ATX breakout board]
-    button[Front latching button] --> pb
-    pb -- PS_ON --> psu
-    pb -- 12V --> pd[PD module]
-    pd -- USB-C power --> mb[Dell 5320 board]
-    psu -- PCIe power --> gpu[Tesla V100]
-    mb -- M.2 slot --> riser[M.2 to PCIe riser] --> gpu
-    batt[Battery] -- F8YTT cable --> mb
-    mb -- USB --> ssd[SSD on RTL9210B]
-    mb -- USB --> eth[Ethernet adapter] --> rj45[RJ45 on back panel]
-    mb --> cpufan[CPU fan]
-    psu --> fan[120 mm front fan]
-```
+<!-- TODO (Thanish): check every wire against the real build before the first power-on -->
+![Wiring diagram](images/wiring.png)
 
 ### Render (optional)
 <!-- ![Render](images/render.png) -->
