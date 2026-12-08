@@ -20,7 +20,7 @@ At Maker Faire, someone would walk up, press the button, and type a question int
 
 ## Why I made it
 
-<!-- TODO (Thanish): write this  The problem it solves, what got me interested, what i wanted to learn. -->
+Many people are concerned with using AI as their chats and data privacy are violated and sent to the cloud. People don't know what and how their data is being used and where it goes. Using a local hosted ai model prevents data leaks as all the data stays on the local model, AKA the juicebox machine. Because local hosted ai boxes already exist for pros its a market that already exists, and also they are very expensive which isn't helpful for people trying to join the AI community. Using laptop boards and old V100 help keep the cost of the box down, allowing for most people to buy the juicebox introducing local host ai to more people. I learned a lot about local hosting ai in this project, especially about the hardware components.
 
 ## Design
 
