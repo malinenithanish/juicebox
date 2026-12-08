@@ -1,6 +1,6 @@
 # Firmware / software
 
-Juicebox has no microcontroller, so there is no firmware to flash. The power board is just wiring and switching: the front button triggers the ATX supply's PS_ON signal, and the board hands power to the rest of the system.
+Juicebox has no microcontroller and no custom PCB, so there is no firmware to flash. Power is handled by an off-the-shelf ATX breakout board: the front latching button switches the supply's PS_ON signal, and the breakout's 12V terminals feed the USB-C PD module.
 
 All of the software runs on the Dell Latitude 5320 motherboard:
 
