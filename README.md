@@ -1,6 +1,6 @@
 # Juicebox
 
-Juicebox is a small 3D-printed box that runs AI models on your own desk instead of in the cloud. Inside is a repurposed Dell Latitude 5320 laptop motherboard driving a Tesla V100 GPU, sized for people getting into AI who want to run models up to about 32B parameters at home.
+Juicebox is a small 3D-printed box that runs AI models on your own desk instead of in the cloud. Inside is a repurposed Dell Latitude 5320 laptop motherboard driving a Tesla V100 GPU, sized for people getting into AI who want to run models up to about 14B parameters at home, fully on the GPU.
 
 Built for [Hack Club Fallen](https://fallen.hackclub.com).
 
