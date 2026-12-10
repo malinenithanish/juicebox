@@ -1,8 +1,24 @@
 Item,Description,Quantity,Unit Price (USD),Total (USD),Link,Already Own?
+Dell Latitude 5320 motherboard,"i7-1185G7 system board with 16GB RAM, used, eBay, free shipping",1,86.44,86.44,https://www.ebay.com/itm/334582657293,Yes
 5320 CPU fan + heatsink,"Genuine Dell Latitude 5320 CPU fan and heatsink combo, used, eBay, free shipping",1,13.16,13.16,https://www.ebay.com/itm/900053907483,No
 5320 battery cable F8YTT,"Genuine Dell battery-to-board cable, eBay, free shipping",1,8.99,8.99,https://www.ebay.com/itm/116601376551,No
 5320 power button board,"Dell 5XWCJ power button module, only needed for the first BIOS boot (before Wake on AC is turned on); new from Tekdep, a used pull on eBay is cheaper if one is listed",1,42.01,42.01,https://tekdep.com/product/new-oem-5xwcj-power-button-fingerprint-reader-module-circuit-board-replacement-for-dell-latitude-5320-13,No
 5320 battery,"7FMXV 63Wh 4-cell replacement battery, eBay; price includes $1.99 shipping",1,19.94,19.94,https://www.ebay.com/itm/136927447119,No
 Tesla V100 16GB SXM2 + PCIe adapter kit,"V100 SXM2 16GB GPU with SXM2 to PCIe x16 adapter board, AliExpress (choose the ""SXM2 To PCIE 16GB"" option)",1,196.59,196.59,https://www.aliexpress.us/item/3256812933974518.html,No
 M.2 to PCIe x16 riser,"ADT-Link M.2 NVMe (M key) to PCIe 4.0 x16 riser cable, 45 cm, AliExpress, free shipping",1,16.79,16.79,https://www.aliexpress.us/item/3256807394345947.html,No
-TOTAL,,,,297.48,,
+ATX power supply,"COBA CS-550it 550W 80 PLUS Bronze, eBay, free shipping",1,20.99,20.99,https://www.ebay.com/itm/307322485360,Yes
+ATX 24-pin breakout board,"XH-M229 ATX 24-pin breakout board with power switch and screw terminals, AliExpress",1,9.33,9.33,https://www.aliexpress.us/item/3256807894159279.html,Yes
+USB-C PD module,"PD 65W step-down module (8-32V in, USB-C PD out up to 20V 3.25A), AliExpress (choose ""PD65W"")",1,1.70,1.70,https://www.aliexpress.us/item/3256809322582841.html,Yes
+M.2 NVMe SSD 512GB,"ONEBOOM X300 512GB M.2 2230 NVMe PCIe 3.0, Newegg, free shipping",1,45.99,45.99,https://www.newegg.com/p/0D9-010Y-00008,Yes
+RTL9210B M.2 to USB-C adapter,"RTL9210B M.2 NVMe/SATA to USB-C 10Gbps adapter board (2230), AliExpress",1,9.42,9.42,https://www.aliexpress.us/item/3256807168016826.html,Yes
+USB-C to USB-C cables (2-pack),"1.5 ft, 10 Gbps, 100 W 5A; one for PD module to board, one for SSD adapter to board; Newegg",1,19.49,19.49,https://www.newegg.com/p/181-02BC-002T6,Yes
+120 mm fan,"Arctic P12 PWM front intake fan, eBay, free shipping",1,7.99,7.99,https://www.ebay.com/itm/184945899472,Yes
+Front power button,"16 mm latching metal pushbutton with LED, eBay, free shipping",1,1.00,1.00,https://www.ebay.com/itm/307122405833,Yes
+RJ45 panel mount extension,"1 ft Cat5e RJ45 male to female panel-mount extension with screw ears, eBay, free shipping",1,11.98,11.98,https://www.ebay.com/itm/391324560413,Yes
+USB to Ethernet adapter,"USB 3.0 to RJ45 gigabit Ethernet adapter, eBay, free shipping",1,4.99,4.99,https://www.ebay.com/itm/327443010810,Yes
+Heat-set insert kit,"RAYTRUST 100 pcs M3 heat-set inserts, eBay, free shipping",1,9.11,9.11,https://www.ebay.com/itm/327420133314,Yes
+M2 heat-set inserts,"100 pcs M2 short (CNC Kitchen), for the 5320 board standoffs (3.2 mm holes); Prusa, shipping extra",1,11.99,11.99,https://www.prusa3d.com/product/heat-set-inserts-m2-short-100-pcs/,Yes
+PC screw kit,"36 pc computer screw and standoff kit, eBay, free shipping",1,6.94,6.94,https://www.ebay.com/itm/227479508403,Yes
+Zip ties,"200 pack assorted zip ties, eBay, free shipping",1,3.30,3.30,https://www.ebay.com/itm/860060595215,Yes
+PETG filament,"Creality CR-PETG 1.75 mm, 1 kg, eBay, free shipping",1,10.99,10.99,https://www.ebay.com/itm/357922675022,Yes
+TOTAL,Parts Hack Club is buying (Already Own? = No),,,297.48,,

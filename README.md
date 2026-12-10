@@ -86,7 +86,7 @@ The how-to-use steps and the software setup notes in `firmware/README.md` were w
 | `cad/step/` | STEP file for every part I modeled |
 | `firmware/` | Software setup notes (there's no firmware) |
 | `images/` | Screenshots and photos used in this README |
-| `bom.csv` | Bill of materials: the parts Hack Club is buying, with a link for each |
+| `bom.csv` | Bill of materials, with a link for every part |
 
 ## Build (for the build submission)
 
