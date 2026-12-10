@@ -1,6 +1,6 @@
 # Juicebox
 
-Juicebox is a small 3D-printed box that runs AI models on your own desk instead of in the cloud. Inside is a repurposed Dell Latitude 5320 laptop motherboard driving a Tesla V100 GPU, sized for people getting into AI who want to run models up to about 32B parameters at home.
+Juicebox is a small 3D-printed box that runs AI models on your own desk instead of in the cloud. Inside is a repurposed Dell Latitude 5320 laptop motherboard driving a Tesla V100 GPU, sized for people getting into AI who want to run models up to about 14B parameters at home, fully on the GPU.
 
 Built for [Hack Club Fallen](https://fallen.hackclub.com).
 
@@ -8,13 +8,22 @@ Built for [Hack Club Fallen](https://fallen.hackclub.com).
 
 Juicebox is a local AI server. You plug it in, it boots on its own, and you talk to the AI models on it from your laptop or phone over your home network. Nothing you type leaves the box.
 
-<!-- TODO (Thanish): check each step against how the build actually works -->
+**First time only:** set up the BIOS and software once, following [firmware/README.md](firmware/README.md). The BIOS setting "Wake on AC" is what lets the laptop board start by itself when the power supply turns on.
 
-1. **Plug it in.** Connect the power cord to the back of the box and an Ethernet cable from your router to the RJ45 port on the back.
-2. **Press the front button.** The ATX breakout board switches on the power supply and starts the laptop motherboard. The front fan spins up.
-3. **Wait for it to boot.** The board starts the AI software (Ollama) and loads a model onto the V100's 16 GB of memory.
-4. **Open it from another device.** On a laptop on the same network, open the Juicebox address in a browser or chat app and start asking questions.
-5. **Turn it off.** Press the front button again to shut it down.
+1. **Plug it in.** Power cord into the power supply on the back, and an Ethernet cable from your router into the RJ45 port on the back. Flip the power supply's rocker switch on the back to on (I).
+2. **Press the front button.** It latches in and its LED lights up. The power supply turns on, the V100 and the front fan get power, and the USB-C PD module powers the laptop board, which boots by itself.
+3. **Wait about a minute.** Ubuntu boots and Ollama starts on its own. The first question you ask loads the model onto the V100's 16 GB of memory (10 to 30 seconds); after that it stays loaded and answers right away.
+4. **Use it from another device on the same network.**
+   - In any chat app that works with Ollama (for example [Open WebUI](https://openwebui.com)), set the Ollama address to `http://juicebox.local:11434` (or the box's IP address).
+   - Or from a terminal on a laptop that has Ollama installed: `OLLAMA_HOST=juicebox.local:11434 ollama run qwen3:14b`
+5. **Turn it off, in this order.**
+   1. Shut the computer down first: `ssh YOUR-USER@juicebox.local "sudo shutdown now"`
+   2. Wait about 30 seconds for it to finish.
+   3. Press the front button to release it. The LED goes out and the power supply turns off.
+
+   Don't press the button while the box is running. That cuts power to the V100, but the laptop board keeps running on its battery, so whatever the model was doing crashes.
+
+If the power goes out while the button is pressed in, the Juicebox starts back up by itself when the power comes back.
 
 At Maker Faire, someone would walk up, press the button, and type a question into a laptop next to it, then watch the answer come from the box sitting in front of them.
 
@@ -66,6 +75,10 @@ Juicebox has no custom PCB. Every board is off-the-shelf. An ATX 24-pin breakout
 
 ### Render (optional)
 <!-- ![Render](images/render.png) -->
+
+## AI use
+
+The how-to-use steps and the software setup notes in `firmware/README.md` were written with help from Claude (AI).
 
 ## Repo layout
 
