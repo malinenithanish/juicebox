@@ -70,7 +70,6 @@ Juicebox has no custom PCB. Every board is off-the-shelf. An ATX 24-pin breakout
 
 ### Schematic / wiring diagram
 
-<!-- TODO (Thanish): check every wire against the real build before the first power-on -->
 ![Wiring diagram](images/wiring.png)
 
 ### Render (optional)
